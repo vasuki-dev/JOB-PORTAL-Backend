@@ -1,0 +1,25 @@
+{
+  "name": "job-portal-backend",
+  "version": "1.0.0",
+  "description": "",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "nodemon ./src/server"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/vasuki-dev/JOB-PORTAL-Backend.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/vasuki-dev/JOB-PORTAL-Backend/issues"
+  },
+  "homepage": "https://github.com/vasuki-dev/JOB-PORTAL-Backend#readme",
+  "dependencies": {
+    "express": "^5.2.1",
+    "mongoose": "^9.0.1"
+  }
+}
